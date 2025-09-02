@@ -8,7 +8,7 @@ It's not an official NATS library.
 The library can be installed using the following command:
 
 ```bash
-go get github.com/therealriteshkudalkar/easynats
+go get github.com/SigTuple/easynats
 ```
 
 ## Features

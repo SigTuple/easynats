@@ -14,7 +14,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/therealriteshkudalkar/easynats/nats_store"
+	"github.com/SigTuple/easynats/nats_store"
 
 	"github.com/nats-io/nats.go"
 	"github.com/nats-io/nats.go/jetstream"

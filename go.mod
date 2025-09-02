@@ -1,4 +1,4 @@
-module github.com/therealriteshkudalkar/easynats
+module github.com/SigTuple/easynats
 
 go 1.21.6
 
