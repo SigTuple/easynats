@@ -1,7 +1,7 @@
 package tests
 
 import (
-	"github.com/therealriteshkudalkar/easynats"
+	"github.com/SigTuple/easynats"
 	"testing"
 	"time"
 )
